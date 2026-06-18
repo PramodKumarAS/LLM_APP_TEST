@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# DeepEval
+.deepeval/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
